@@ -1,0 +1,6 @@
+<resources>
+    <item name="new_task_title" type="id" />
+    <item name="subtask_name" type="id" />
+    <item name="tag_name" type="id" />
+    <item name="note_editor" type="id" />
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DayFlow</string>
+    <string name="tagline">День начинается с простого плана</string>
+    <string name="my_tasks">Мои задачи</string>
+    <string name="today">Сегодня</string>
+    <string name="progress_label">ПРОГРЕСС ДНЯ</string>
+    <string name="progress_count">Выполнено %1$d из %2$d</string>
+    <string name="progress_hint">Отмечай готовое — шаг за шагом.</string>
+    <string name="list_hint">Нажми на задачу, чтобы открыть её карточку.</string>
+    <string name="task_checkbox_description">Выполнена задача: %1$s</string>
+    <string name="intent_section">Передать сообщение</string>
+    <string name="intent_description">Один текст — два способа открыть новый экран.</string>
+    <string name="message_label">Твоё сообщение</string>
+    <string name="message_hint">Например: Привет, Android!</string>
+    <string name="message_error">Сначала введи сообщение</string>
+    <string name="explicit_button">Открыть: явный Intent</string>
+    <string name="implicit_button">Открыть: неявный Intent</string>
+    <string name="explicit_intent">Явный Intent</string>
+    <string name="implicit_intent">Неявный Intent</string>
+    <string name="intent_title">Intent</string>
+    <string name="result_caption">Переданное сообщение</string>
+    <string name="result_description">Текст получен на новом экране.</string>
+    <string name="back_button">Назад к задачам</string>
+    <string name="no_message">Сообщение не передано</string>
+    <string name="no_activity">Не удалось открыть сообщение.</string>
+    <string name="dialog_button">Показать диалог</string>
+    <string name="dialog_title">Небольшой шаг — уже прогресс</string>
+    <string name="dialog_message">DayFlow — планировщик задач. Отмечай выполненное и следи за прогрессом.\n\nЗадачи и отметки сохраняются на устройстве.</string>
+    <string name="dialog_close">Понятно</string>
+    <string name="task_1_title">Составить план дня</string>
+    <string name="task_1_description">Выбрать главное и расставить приоритеты</string>
+    <string name="task_2_title">Повторить Kotlin</string>
+    <string name="task_2_description">Переменные, условия и функции</string>
+    <string name="task_3_title">Сверстать главный экран</string>
+    <string name="task_3_description">Заголовок, карточки и отступы в XML</string>
+    <string name="task_4_title">Собрать список задач</string>
+    <string name="task_4_description">RecyclerView, Adapter и ViewHolder</string>
+    <string name="task_5_title">Проверить два Intent</string>
+    <string name="task_5_description">Передать текст и вернуться назад</string>
+    <string name="task_6_title">Сделать перерыв</string>
+    <string name="task_6_description">Немного пройтись и отдохнуть</string>
+    <string name="task_7_title">Запустить на телефоне</string>
+    <string name="task_7_description">Подключить USB и проверить приложение</string>
+    <string name="task_8_title">Подготовить материалы</string>
+    <string name="task_8_description">Собрать файлы и сохранить проект</string>
+</resources>

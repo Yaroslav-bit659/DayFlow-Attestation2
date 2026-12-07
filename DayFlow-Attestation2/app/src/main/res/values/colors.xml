@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="primary">#4157B2</color>
+    <color name="primary_light">#EDF0FF</color>
+    <color name="text_primary">#20283F</color>
+    <color name="text_secondary">#586078</color>
+    <color name="border">#D9DFED</color>
+    <color name="progress_track">#D8DFF7</color>
+    <color name="ripple">#244157B2</color>
+</resources>
